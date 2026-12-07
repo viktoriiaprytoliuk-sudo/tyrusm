@@ -1,0 +1,425 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #e9e9e9;
+    font-family: Georgia, serif;
+    color: #f5f8d8;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 20px auto;
+    background-color: #050a06;
+}
+
+/* Головний екран */
+.hero {
+    height: 450px;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.25),
+        rgba(0, 0, 0, 0.35)
+    ),
+    url("https://images.unsplash.com/photo-1448375240586-882707db888b?w=1400");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 65px;
+    font-weight: normal;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Кнопки */
+.button {
+    display: inline-block;
+    background-color: #f3ffd5;
+    color: #26351d;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #c8d99b;
+}
+
+/* Сітка сторінки */
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+/* Фото */
+.photo-block {
+    height: 500px;
+    overflow: hidden;
+}
+
+.photo-block img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Блок підписки */
+.intro-block {
+    background-color: #030704;
+    min-height: 500px;
+    padding: 50px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.intro-block h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.intro-block p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.subscribe {
+    background-color: #f3ffd5;
+    color: #172114;
+    padding: 25px;
+}
+
+.subscribe h3 {
+    margin-bottom: 15px;
+}
+
+.subscribe input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #c5d1a7;
+    background: transparent;
+}
+
+.subscribe button {
+    background-color: #273b20;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.subscribe small {
+    display: block;
+    margin-top: 12px;
+}
+
+/* Про мене */
+.about-block {
+    background-color: #030704;
+    padding: 35px;
+}
+
+.about-block h2 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.about-block p {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.about-block img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+/* Останні статті */
+.latest-block {
+    background-color: #f3ffd5;
+    color: #172114;
+    padding: 35px;
+}
+
+.latest-block h2 {
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.article {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.article img {
+    width: 42%;
+    height: 110px;
+    object-fit: cover;
+}
+
+.article h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.article p {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Для телефонів */
+@media (max-width: 600px) {
+    .container {
+        margin: 0;
+    }
+
+    .hero {
+        height: 350px;
+    }
+
+    .hero-content h1 {
+        font-size: 45px;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-block {
+        height: 350px;
+    }
+
+    .intro-block {
+        min-height: 350px;
+    }
+}
+/* Меню сторінок */
+.navbar {
+    background-color: #080e09;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: #f3ffd5;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navbar a:hover {
+    color: #a8c47d;
+}
+
+/* Заголовки сторінок */
+.page-hero {
+    height: 350px;
+    background: url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1400") center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.page-hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+/* Вміст сторінок */
+.page-content {
+    background-color: #f3ffd5;
+    color: #172114;
+    padding: 40px;
+}
+
+.page-content h2 {
+    margin-bottom: 20px;
+    font-size: 27px;
+}
+
+.page-content p {
+    line-height: 1.7;
+}
+
+/* Картки місць */
+.places-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.place-card {
+    background: white;
+    padding: 15px;
+}
+
+.place-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.place-card h3 {
+    margin: 15px 0;
+}
+
+/* Блоки порад */
+.tip, .fact {
+    background-color: #e5edc9;
+    padding: 25px;
+    margin: 20px 0;
+    border-left: 4px solid #637c4b;
+}
+
+.wide-photo {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    margin: 25px 0;
+}
+
+@media (max-width: 600px) {
+    .places-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-content {
+        padding: 20px;
+    }
+}
+
+
+/* Меню сторінок */
+.navbar {
+    background-color: #080e09;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: #f3ffd5;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navbar a:hover {
+    color: #a8c47d;
+}
+
+/* Заголовки сторінок */
+.page-hero {
+    height: 350px;
+    background: url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1400") center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.page-hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+/* Вміст сторінок */
+.page-content {
+    background-color: #f3ffd5;
+    color: #172114;
+    padding: 40px;
+}
+
+.page-content h2 {
+    margin-bottom: 20px;
+    font-size: 27px;
+}
+
+.page-content p {
+    line-height: 1.7;
+}
+
+/* Картки місць */
+.places-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.place-card {
+    background: white;
+    padding: 15px;
+}
+
+.place-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.place-card h3 {
+    margin: 15px 0;
+}
+
+/* Блоки порад */
+.tip, .fact {
+    background-color: #e5edc9;
+    padding: 25px;
+    margin: 20px 0;
+    border-left: 4px solid #637c4b;
+}
+
+.wide-photo {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    margin: 25px 0;
+}
+
+@media (max-width: 600px) {
+    .places-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-content {
+        padding: 20px;
+    }
+}
